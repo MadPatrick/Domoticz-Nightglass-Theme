@@ -2,7 +2,8 @@
 # This .gitignore file was automatically created by Microsoft(R) Visual Studio.
 ################################################################################
 
-/.claude
+/.claude/*
+!/.claude/agents/
 /.vs
 /node_modules
 /domoticz-development
